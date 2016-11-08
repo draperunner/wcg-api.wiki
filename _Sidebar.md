@@ -1,4 +1,4 @@
-WCG API Reference
+WCG API
 ===============
 
 - [[Home]]
