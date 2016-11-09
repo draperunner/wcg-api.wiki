@@ -1,7 +1,7 @@
 API endpoints related to team related statistics.
 
 
-### Main page for stats by 
+### Main page for stats by team
 ```
 http://wcg-api.byrkje.land/teams
 ```
