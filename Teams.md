@@ -32,3 +32,5 @@ http://wcg-api.byrkje.land/teams/alltime
 | `sort`  | `avg_points` | `points`, `members`, `cpu`, `avg_points` | Sorts the leaderboard by param, descending |
 | `type`  | `all`        | `all`, `unclassified`, `company`, `primary_school`, `secondary_school`, `junior_college`, `university_or_department`, `government_agency` | Shows only teams of the specified type |
 | `country` | | [ISO 3166-1 alpha-2](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2) two letter country code |
+| `page` | `1`           |                                          | The pagination number |
+| `page_size` | `100`    |                                          | The number of teams to return per page |
