@@ -43,4 +43,4 @@ http://wcg-api.byrkje.land/teams/yesterday
 **Corresponds to**: https://secure.worldcommunitygrid.org/stat/viewStatsByTeamY.do
 
 #### Query parameters:
-Same as for [Team leaderboards for all-time statistics](https://github.com/draperunner/wcg-api/wiki/Teams/_edit#team-leaderboards-for-all-time-statistics)
+Same as for [Team leaderboards for all-time statistics](https://github.com/draperunner/wcg-api/wiki/Teams#team-leaderboards-for-all-time-statistics)
