@@ -3,7 +3,7 @@ API endpoints related to team related statistics.
 
 ### Main page for stats by team
 ```
-http://wcg-api.byrkje.land/teams
+https://wcg-api.byrkje.land/teams
 ```
 **Method**: GET  
 **Corresponds to**: https://secure.worldcommunitygrid.org/stat/viewTeams.do
@@ -12,7 +12,7 @@ Returns main statistics page for Stats by Team.
 
 ### Statistics for a given team
 ```
-http://wcg-api.byrkje.land/teams/:teamId
+https://wcg-api.byrkje.land/teams/:teamId
 ```
 **Method**: GET  
 **Corresponds to**: https://secure.worldcommunitygrid.org/team/viewTeamInfo.do?teamId=TEAMID
@@ -21,7 +21,7 @@ Returns statistics page for a specified team.
 
 ### Team leaderboards for all-time statistics 
 ```
-http://wcg-api.byrkje.land/teams/alltime
+https://wcg-api.byrkje.land/teams/alltime
 ```
 **Method**: GET  
 **Corresponds to**: https://secure.worldcommunitygrid.org/stat/viewStatsByTeamAT.do
@@ -37,7 +37,7 @@ http://wcg-api.byrkje.land/teams/alltime
 
 ### Team leaderboards for yesterday's statistics 
 ```
-http://wcg-api.byrkje.land/teams/yesterday
+https://wcg-api.byrkje.land/teams/yesterday
 ```
 **Method**: GET  
 **Corresponds to**: https://secure.worldcommunitygrid.org/stat/viewStatsByTeamY.do
